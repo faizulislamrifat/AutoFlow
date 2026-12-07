@@ -1,9 +1,11 @@
 # ⚡ AutoFlow By Faizul Islam Rifat
 > **Batch Studio for Google Flow** — The ultimate batch prompt automation and bulk video generator studio for Google Flow.
 
-[![Version](https://img.shields.io/badge/version-2.7.1-blue.svg?style=for-the-badge&logo=googlechrome)](https://github.com/)
+[![Version](https://img.shields.io/badge/version-2.7.1-blue.svg?style=for-the-badge&logo=googlechrome)](https://github.com/faizulislamrifat/AutoFlow)
 [![Platform](https://img.shields.io/badge/platform-Chrome_Extension-38bdf8.svg?style=for-the-badge)](https://flow.google.com)
-[![Author](https://img.shields.io/badge/Author-Faizul_Islam_Rifat-00d2ff.svg?style=for-the-badge)](https://www.facebook.com/faizulislamrifatkhan)
+[![Author](https://img.shields.io/badge/Author-Faizul_Islam_Rifat-00d2ff.svg?style=for-the-badge)](https://faizul-islam-rifat.vercel.app)
+[![Discussions](https://img.shields.io/badge/Community-Discussions-00e5ff?style=for-the-badge&logo=github&logoColor=black)](https://github.com/faizulislamrifat/AutoFlow/discussions)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-7c5cfc?style=for-the-badge&logo=vercel&logoColor=white)](https://faizul-islam-rifat.vercel.app)
 
 ---
 
@@ -28,13 +30,13 @@
 ## 📥 Installation Guide
 
 1. Clone or download this repository:
-   ```bash
-   git clone https://github.com/faizulislamrifat/AutoFlow.git
-   ```
+```bash
+git clone https://github.com/faizulislamrifat/AutoFlow.git
+```
 2. Open Google Chrome and navigate to:
-   ```text
-   chrome://extensions/
-   ```
+```text
+chrome://extensions/
+```
 3. Enable **Developer mode** in the top right corner.
 4. Click **Load unpacked** in the top left corner.
 5. Select the repository root folder (the folder containing `manifest.json`).
@@ -64,13 +66,23 @@
 
 ---
 
+## 💬 Feedback & Bug Reports
+
+Have a feature request, prompt workflow idea, or bug report?
+* 🐛 **Bug Reports & Feature Requests:** [Open an Issue](https://github.com/faizulislamrifat/AutoFlow/issues)
+* 💡 **Questions, Tips & Showcase:** [Join GitHub Discussions](https://github.com/faizulislamrifat/AutoFlow/discussions)
+
+---
+
 ## 👤 Author & Connect
 
 **Faizul Islam Rifat**
-* 🌐 **Facebook:** [faizulislamrifatkhan](https://www.facebook.com/faizulislamrifatkhan)
-* 📺 **YouTube:** [@faizulislamrifatt](https://www.youtube.com/@faizulislamrifatt)
-* 💬 **WhatsApp Channel:** [AutoFlow Official](https://whatsapp.com/channel/0029VbE9x452phHPoJopqq0x)
-* ✈️ **Telegram Channel:** [@faizulislamrifatt](https://t.me/faizulislamrifatt)
+* 🌐 **Portfolio:** [faizul-islam-rifat.vercel.app](https://faizul-islam-rifat.vercel.app)
+* 🐙 **GitHub:** [@faizulislamrifat](https://github.com/faizulislamrifat)
+* 📺 **YouTube:** [@iamfaizulislamrifat](https://www.youtube.com/@iamfaizulislamrifat)
+* 📘 **Facebook:** [faizulislamxifat](https://www.facebook.com/faizulislamxifat)
+* 📸 **Instagram:** [@iamfaizulislamrifat](https://www.instagram.com/iamfaizulislamrifat)
+* 💼 **LinkedIn:** [iamfaizulislamrifat](https://www.linkedin.com/in/iamfaizulislamrifat)
 
 ---
 
